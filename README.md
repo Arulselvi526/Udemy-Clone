@@ -11,13 +11,13 @@ Popular courses section with ratings and reviews
 Fully responsive layout using Flexbox/Grid
 Footer with useful links and copyright information
 
-Technologies Used
+# Technologies used
 HTML5
 CSS3
 Flexbox
 CSS Grid
 
-Outcome
+# outcome
 A static and responsive Udemy website clone that demonstrates front-end development and responsive web design skills.
 
  Thank you for visiting my Udemy-Clone Website!
